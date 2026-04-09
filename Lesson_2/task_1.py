@@ -1,0 +1,1 @@
+print("Cześć, nazywam się Michał\njestem fanem sportów ekstremalnych\nuczę się pythona,aby zmienić branze ")
